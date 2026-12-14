@@ -42,15 +42,15 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
 <details>
  <summary>👨‍💻 <b>Programming stats (Click to expand)</b>: </summary>
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C899%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C933%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-7%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-13%20hrs%2016%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 736.3 kB Used in GitHub's Storage 
+> 📦 746.1 kB Used in GitHub's Storage 
  > 
-> 🏆 48 Contributions in the Year 2026
+> 🏆 51 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -58,95 +58,20 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
  > 
 > 🔑 2 Private Repositories 
  > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                99544 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
-🌆 Daytime                350273 commits      ██████████░░░░░░░░░░░░░░░   39.73 % 
-🌃 Evening                399596 commits      ███████████░░░░░░░░░░░░░░   45.32 % 
-🌙 Night                  32242 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
-```
-📅 **I'm Most Productive on Tuesday** 
-
-```text
-Monday                   133250 commits      ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
-Tuesday                  271879 commits      ████████░░░░░░░░░░░░░░░░░   30.84 % 
-Wednesday                115146 commits      ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
-Thursday                 92765 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-Friday                   76527 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   08.68 % 
-Saturday                 70627 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
-Sunday                   121461 commits      ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Europe/Paris
-
-💬 Programming Languages: 
-Other                    2 hrs 6 mins        ██████████░░░░░░░░░░░░░░░   39.83 % 
-Terraform                55 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.68 % 
-YAML                     47 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
-Markdown                 41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.09 % 
-JSON                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
-
-🔥 Editors: 
-VS Code                  3 hrs 45 mins       ██████████████████░░░░░░░   71.31 % 
-Bash                     1 hr 7 mins         █████░░░░░░░░░░░░░░░░░░░░   21.33 % 
-KiloCode                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-Vim                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-
-🐱‍💻 Projects: 
-CMACGM                   2 hrs 19 mins       ███████████░░░░░░░░░░░░░░   43.95 % 
-OA                       1 hr 15 mins        ██████░░░░░░░░░░░░░░░░░░░   23.94 % 
-homelab                  1 hr 10 mins        ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
-autom                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
-Terminal                 12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 % 
-
-💻 Operating System: 
-WSL                      4 hrs 2 mins        ███████████████████░░░░░░   76.56 % 
-Linux                    1 hr 14 mins        ██████░░░░░░░░░░░░░░░░░░░   23.44 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 40 mins (12.74%)
-
-✍️ 1,459 lines written by AI, 20,521 lines written by hand (6.64% AI-written)
-
-🔤 7,988,097 Input Tokens, 25,068 Output Tokens
-
-💵 $28.85 Estimated AI Cost This Week
-
-🧠 8 AI Sessions, 80 AI Prompts
-
-DeepSeek                 1,411 lines         █████████████████████░░░░   85.93 % 
-Vscode                   218 lines           ███░░░░░░░░░░░░░░░░░░░░░░   13.28 % 
-KiloCode                 13 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 6.64% of written lines came from AI
-📝 Concise Prompter — average 77 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🔍 Hands-On Reviewer — 94.87% of changed lines were hand-edited
-```
-
 **I Mostly Code in Python** 
 
 ```text
 Python                   19 repos            ███████████░░░░░░░░░░░░░░   44.19 % 
 JavaScript               5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
 Go                       4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
-JSON                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+Markdown                 2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
 Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
 ```
 
 
 
 
- Last Updated on 01/11/2026 20:25:18 UTC
+ Last Updated on 14/12/2026 09:13:58 UTC
 <!--END_SECTION:waka-->
 
 </details>
