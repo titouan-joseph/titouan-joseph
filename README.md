@@ -48,7 +48,7 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
 
 **🐱 My GitHub Data** 
 
-> 📦 748.5 kB Used in GitHub's Storage 
+> 📦 749.0 kB Used in GitHub's Storage 
  > 
 > 🏆 52 Contributions in the Year 2026
  > 
@@ -62,20 +62,20 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
 
 ```text
 🌞 Morning                101751 commits      ███░░░░░░░░░░░░░░░░░░░░░░   11.31 % 
-🌆 Daytime                357203 commits      ██████████░░░░░░░░░░░░░░░   39.72 % 
-🌃 Evening                407517 commits      ███████████░░░░░░░░░░░░░░   45.31 % 
+🌆 Daytime                357208 commits      ██████████░░░░░░░░░░░░░░░   39.72 % 
+🌃 Evening                407512 commits      ███████████░░░░░░░░░░░░░░   45.31 % 
 🌙 Night                  32872 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   135889 commits      ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
-Tuesday                  277027 commits      ████████░░░░░░░░░░░░░░░░░   30.80 % 
+Monday                   135890 commits      ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
+Tuesday                  277021 commits      ████████░░░░░░░░░░░░░░░░░   30.80 % 
 Wednesday                117531 commits      ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
 Thursday                 94610 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-Friday                   78040 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   08.68 % 
-Saturday                 72193 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
-Sunday                   124053 commits      ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
+Friday                   78041 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   08.68 % 
+Saturday                 72196 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+Sunday                   124054 commits      ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
 ```
 
 
@@ -85,54 +85,54 @@ Sunday                   124053 commits      ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-YAML                     3 hrs 36 mins       ████████░░░░░░░░░░░░░░░░░   32.01 % 
-Other                    2 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   22.82 % 
-Terraform                2 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
-Shell                    1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-Docker                   21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
+Other                    2 hrs 40 mins       ███████░░░░░░░░░░░░░░░░░░   28.28 % 
+YAML                     2 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   24.43 % 
+Shell                    1 hr 48 mins        █████░░░░░░░░░░░░░░░░░░░░   19.08 % 
+Terraform                1 hr 37 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.26 % 
+Docker                   24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 19 mins       ██████████████░░░░░░░░░░░   56.02 % 
-Bash                     4 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   37.34 % 
-Copilot CLI              25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
-KiloCode                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
-Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+VS Code                  4 hrs 31 mins       ████████████░░░░░░░░░░░░░   47.80 % 
+Bash                     4 hrs 26 mins       ████████████░░░░░░░░░░░░░   47.04 % 
+Copilot CLI              25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
+KiloCode                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 🐱‍💻 Projects: 
-homelab                  4 hrs 8 mins        █████████░░░░░░░░░░░░░░░░   36.78 % 
-infra                    2 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   22.09 % 
-CMACGM                   1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
-Terminal                 1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-OA                       1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   09.03 % 
+homelab                  3 hrs 35 mins       █████████░░░░░░░░░░░░░░░░   37.97 % 
+infra                    2 hrs 38 mins       ███████░░░░░░░░░░░░░░░░░░   27.87 % 
+Terminal                 1 hr 48 mins        █████░░░░░░░░░░░░░░░░░░░░   19.08 % 
+CMACGM                   1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+OA                       14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
 
 💻 Operating System: 
-Linux                    6 hrs 50 mins       ███████████████░░░░░░░░░░   60.61 % 
-WSL                      4 hrs 26 mins       ██████████░░░░░░░░░░░░░░░   39.39 % 
+Linux                    7 hrs 6 mins        ███████████████████░░░░░░   75.21 % 
+WSL                      2 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   24.79 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 36 mins (14.29%)
+⏱ AI Coding Time: 1 hr (10.61%)
 
-✍️ 344 lines written by AI, 870 lines written by hand (28.34% AI-written)
+✍️ 77 lines written by AI, 839 lines written by hand (8.41% AI-written)
 
-🔤 8,606,550 Input Tokens, 113,747 Output Tokens
+🔤 4,290,245 Input Tokens, 83,102 Output Tokens
 
-💵 $26.35 Estimated AI Cost This Week
+💵 $14.57 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 89 AI Prompts
+🧠 6 AI Sessions, 35 AI Prompts
 
-DeepSeek                 301 lines           ██████████████████████░░░   87.50 % 
-KiloCode                 20 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
-Vscode                   16 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-GPT                      7 lines             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+DeepSeek                 58 lines            ██████████████░░░░░░░░░░░   57.43 % 
+KiloCode                 20 lines            █████░░░░░░░░░░░░░░░░░░░░   19.80 % 
+Vscode                   16 lines            ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+GPT                      7 lines             ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 28.34% of written lines came from AI
-📝 Concise Prompter — average 91 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🔍 Hands-On Reviewer — 78.74% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 8.41% of written lines came from AI
+📝 Concise Prompter — average 98 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 93.96% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -148,7 +148,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 20:21:32 UTC
+ Last Updated on 19/12/2026 19:46:04 UTC
 <!--END_SECTION:waka-->
 
 </details>
