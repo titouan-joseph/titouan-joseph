@@ -48,7 +48,7 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
 
 **🐱 My GitHub Data** 
 
-> 📦 750.0 kB Used in GitHub's Storage 
+> 📦 750.6 kB Used in GitHub's Storage 
  > 
 > 🏆 52 Contributions in the Year 2026
  > 
@@ -58,80 +58,6 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
  > 
 > 🔑 2 Private Repositories 
  > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                303 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
-🌆 Daytime                685 commits         █████████░░░░░░░░░░░░░░░░   37.80 % 
-🌃 Evening                598 commits         ████████░░░░░░░░░░░░░░░░░   33.00 % 
-🌙 Night                  226 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.47 % 
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday                   272 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
-Tuesday                  252 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
-Wednesday                375 commits         █████░░░░░░░░░░░░░░░░░░░░   20.70 % 
-Thursday                 227 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
-Friday                   195 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
-Saturday                 211 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
-Sunday                   280 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Europe/Paris
-
-💬 Programming Languages: 
-Shell                    1 hr 47 mins        ███████░░░░░░░░░░░░░░░░░░   29.85 % 
-Other                    1 hr 13 mins        █████░░░░░░░░░░░░░░░░░░░░   20.47 % 
-Terraform                1 hr 3 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.64 % 
-YAML                     56 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
-Docker                   24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.88 % 
-
-🔥 Editors: 
-VS Code                  3 hrs 8 mins        █████████████░░░░░░░░░░░░   52.23 % 
-Bash                     2 hrs 52 mins       ████████████░░░░░░░░░░░░░   47.77 % 
-KiloCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🐱‍💻 Projects: 
-infra                    2 hrs 38 mins       ███████████░░░░░░░░░░░░░░   43.74 % 
-Terminal                 1 hr 47 mins        ███████░░░░░░░░░░░░░░░░░░   29.85 % 
-CMACGM                   1 hr 31 mins        ██████░░░░░░░░░░░░░░░░░░░   25.30 % 
-OA                       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
-pedant-x                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
-
-💻 Operating System: 
-Linux                    3 hrs 46 mins       ████████████████░░░░░░░░░   62.75 % 
-WSL                      2 hrs 14 mins       █████████░░░░░░░░░░░░░░░░   37.25 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 3 mins (1.0%)
-
-✍️ 12 lines written by AI, 459 lines written by hand (2.55% AI-written)
-
-🔤 97,097 Input Tokens, 963 Output Tokens
-
-💵 $1.93 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 5 AI Prompts
-
-KiloCode                 20 lines            ██████████████░░░░░░░░░░░   55.56 % 
-DeepSeek                 16 lines            ███████████░░░░░░░░░░░░░░   44.44 % 
-Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 2.55% of written lines came from AI
-📝 Concise Prompter — average 87 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 98.12% of changed lines were hand-edited
-```
-
 **I Mostly Code in Python** 
 
 ```text
@@ -145,7 +71,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 21:53:52 UTC
+ Last Updated on 22/12/2026 20:04:33 UTC
 <!--END_SECTION:waka-->
 
 </details>
