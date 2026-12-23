@@ -42,13 +42,13 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
 <details>
  <summary>👨‍💻 <b>Programming stats (Click to expand)</b>: </summary>
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C939%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C941%20hrs%2035%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-13%20hrs%2020%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 750.6 kB Used in GitHub's Storage 
+> 📦 751.1 kB Used in GitHub's Storage 
  > 
 > 🏆 52 Contributions in the Year 2026
  > 
@@ -58,6 +58,78 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
  > 
 > 🔑 2 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                303 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
+🌆 Daytime                685 commits         █████████░░░░░░░░░░░░░░░░   37.80 % 
+🌃 Evening                598 commits         ████████░░░░░░░░░░░░░░░░░   33.00 % 
+🌙 Night                  226 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.47 % 
+```
+📅 **I'm Most Productive on Wednesday** 
+
+```text
+Monday                   272 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
+Tuesday                  252 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
+Wednesday                375 commits         █████░░░░░░░░░░░░░░░░░░░░   20.70 % 
+Thursday                 227 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
+Friday                   195 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
+Saturday                 211 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
+Sunday                   280 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Europe/Paris
+
+💬 Programming Languages: 
+Shell                    2 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   35.81 % 
+Other                    1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.95 % 
+Terraform                1 hr 3 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
+YAML                     1 hr 2 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
+Docker                   24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+
+🔥 Editors: 
+Bash                     3 hrs 36 mins       █████████████░░░░░░░░░░░░   52.51 % 
+VS Code                  3 hrs 15 mins       ████████████░░░░░░░░░░░░░   47.44 % 
+Vim                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+
+🐱‍💻 Projects: 
+infra                    2 hrs 42 mins       ██████████░░░░░░░░░░░░░░░   39.34 % 
+Terminal                 2 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   35.81 % 
+CMACGM                   1 hr 31 mins        ██████░░░░░░░░░░░░░░░░░░░   22.17 % 
+festirail                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
+OA                       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+
+💻 Operating System: 
+Linux                    4 hrs 37 mins       █████████████████░░░░░░░░   67.36 % 
+WSL                      2 hrs 14 mins       ████████░░░░░░░░░░░░░░░░░   32.64 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 3 mins (0.88%)
+
+✍️ 12 lines written by AI, 460 lines written by hand (2.54% AI-written)
+
+🔤 97,097 Input Tokens, 963 Output Tokens
+
+💵 $0.31 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 5 AI Prompts
+
+KiloCode                 12 lines            █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 2.54% of written lines came from AI
+📝 Concise Prompter — average 87 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 98.12% of changed lines were hand-edited
+```
+
 **I Mostly Code in Python** 
 
 ```text
@@ -71,7 +143,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 20:04:33 UTC
+ Last Updated on 23/12/2026 19:45:07 UTC
 <!--END_SECTION:waka-->
 
 </details>
