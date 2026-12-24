@@ -42,13 +42,13 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
 <details>
  <summary>👨‍💻 <b>Programming stats (Click to expand)</b>: </summary>
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C941%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C942%20hrs%2010%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-13%20hrs%2020%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 751.1 kB Used in GitHub's Storage 
+> 📦 751.6 kB Used in GitHub's Storage 
  > 
 > 🏆 52 Contributions in the Year 2026
  > 
@@ -85,35 +85,35 @@ Sunday                   280 commits         ████░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Shell                    2 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   35.81 % 
-Other                    1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.95 % 
-Terraform                1 hr 3 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
-YAML                     1 hr 2 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
-Docker                   24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+Shell                    4 hrs 18 mins       █████████████░░░░░░░░░░░░   52.20 % 
+Other                    1 hr 40 mins        █████░░░░░░░░░░░░░░░░░░░░   20.32 % 
+Terraform                56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
+YAML                     52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
+Bash                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
 
 🔥 Editors: 
-Bash                     3 hrs 36 mins       █████████████░░░░░░░░░░░░   52.51 % 
-VS Code                  3 hrs 15 mins       ████████████░░░░░░░░░░░░░   47.44 % 
-Vim                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Bash                     5 hrs 49 mins       ██████████████████░░░░░░░   70.65 % 
+VS Code                  2 hrs 24 mins       ███████░░░░░░░░░░░░░░░░░░   29.31 % 
+Vim                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🐱‍💻 Projects: 
-infra                    2 hrs 42 mins       ██████████░░░░░░░░░░░░░░░   39.34 % 
-Terminal                 2 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   35.81 % 
-CMACGM                   1 hr 31 mins        ██████░░░░░░░░░░░░░░░░░░░   22.17 % 
-festirail                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
-OA                       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+Terminal                 4 hrs 18 mins       █████████████░░░░░░░░░░░░   52.20 % 
+infra                    2 hrs 31 mins       ████████░░░░░░░░░░░░░░░░░   30.71 % 
+CMACGM                   1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
+festirail                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+homelab                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
 
 💻 Operating System: 
-Linux                    4 hrs 37 mins       █████████████████░░░░░░░░   67.36 % 
-WSL                      2 hrs 14 mins       ████████░░░░░░░░░░░░░░░░░   32.64 % 
+Linux                    7 hrs 2 mins        █████████████████████░░░░   85.38 % 
+WSL                      1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 mins (0.88%)
+⏱ AI Coding Time: 3 mins (0.73%)
 
-✍️ 12 lines written by AI, 460 lines written by hand (2.54% AI-written)
+✍️ 12 lines written by AI, 251 lines written by hand (4.56% AI-written)
 
 🔤 97,097 Input Tokens, 963 Output Tokens
 
@@ -124,10 +124,10 @@ WSL                      2 hrs 14 mins       ████████░░░�
 KiloCode                 12 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 2.54% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 4.56% of written lines came from AI
 📝 Concise Prompter — average 87 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 98.12% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 96.69% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -143,7 +143,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 19:45:07 UTC
+ Last Updated on 24/12/2026 19:43:42 UTC
 <!--END_SECTION:waka-->
 
 </details>
