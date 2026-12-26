@@ -42,13 +42,13 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
 <details>
  <summary>👨‍💻 <b>Programming stats (Click to expand)</b>: </summary>
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C942%20hrs%2010%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C942%20hrs%2025%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-13%20hrs%2020%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 752.2 kB Used in GitHub's Storage 
+> 📦 752.7 kB Used in GitHub's Storage 
  > 
 > 🏆 52 Contributions in the Year 2026
  > 
@@ -85,27 +85,27 @@ Sunday                   280 commits         ████░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Shell                    3 hrs 8 mins        ███████████████░░░░░░░░░░   58.75 % 
-Other                    45 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
-Terraform                41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
-YAML                     37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
-Docker                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Shell                    3 hrs 3 mins        ██████████████░░░░░░░░░░░   57.53 % 
+YAML                     48 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
+Other                    44 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
+Terraform                41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.86 % 
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 🔥 Editors: 
-Bash                     3 hrs 45 mins       ██████████████████░░░░░░░   70.21 % 
-VS Code                  1 hr 35 mins        ███████░░░░░░░░░░░░░░░░░░   29.72 % 
+Bash                     3 hrs 48 mins       ██████████████████░░░░░░░   71.57 % 
+VS Code                  1 hr 30 mins        ███████░░░░░░░░░░░░░░░░░░   28.36 % 
 Vim                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 🐱‍💻 Projects: 
-Terminal                 3 hrs 8 mins        ███████████████░░░░░░░░░░   58.75 % 
-CMACGM                   1 hr 1 min          █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
-infra                    42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
-festirail                14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
-homelab                  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+Terminal                 3 hrs 3 mins        ██████████████░░░░░░░░░░░   57.53 % 
+CMACGM                   46 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
+homelab                  39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+infra                    34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
+festirail                14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
 
 💻 Operating System: 
-Linux                    4 hrs 19 mins       ████████████████████░░░░░   80.81 % 
-WSL                      1 hr 1 min          █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
+Linux                    4 hrs 32 mins       █████████████████████░░░░   85.30 % 
+WSL                      46 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -127,7 +127,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 19:30:56 UTC
+ Last Updated on 26/12/2026 18:30:07 UTC
 <!--END_SECTION:waka-->
 
 </details>
