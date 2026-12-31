@@ -48,7 +48,7 @@ I'm working for [CNS Communications](https://www.cns-com.com/) as consulting eng
 
 **🐱 My GitHub Data** 
 
-> 📦 755.0 kB Used in GitHub's Storage 
+> 📦 755.4 kB Used in GitHub's Storage 
  > 
 > 🏆 53 Contributions in the Year 2026
  > 
@@ -85,24 +85,24 @@ Sunday                   280 commits         ████░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Shell                    2 hrs 48 mins       ████████████████░░░░░░░░░   65.12 % 
-Other                    52 mins             █████░░░░░░░░░░░░░░░░░░░░   20.33 % 
-YAML                     36 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-Terraform                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Shell                    58 mins             █████████████░░░░░░░░░░░░   50.77 % 
+Other                    30 mins             ███████░░░░░░░░░░░░░░░░░░   26.43 % 
+YAML                     24 mins             █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
+Terraform                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 
 🔥 Editors: 
-Bash                     3 hrs 41 mins       █████████████████████░░░░   85.45 % 
-VS Code                  37 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
+Bash                     1 hr 28 mins        ███████████████████░░░░░░   77.20 % 
+VS Code                  26 mins             ██████░░░░░░░░░░░░░░░░░░░   22.80 % 
 
 🐱‍💻 Projects: 
-Terminal                 2 hrs 48 mins       ████████████████░░░░░░░░░   65.12 % 
-homelab                  52 mins             █████░░░░░░░░░░░░░░░░░░░░   20.32 % 
-infra                    30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
-festirail                7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
+Terminal                 58 mins             █████████████░░░░░░░░░░░░   50.77 % 
+homelab                  48 mins             ███████████░░░░░░░░░░░░░░   42.18 % 
+festirail                7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
+infra                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 💻 Operating System: 
-Linux                    4 hrs 18 mins       █████████████████████████   100.00 % 
+Linux                    1 hr 54 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -124,7 +124,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 20:29:34 UTC
+ Last Updated on 31/12/2026 20:44:58 UTC
 <!--END_SECTION:waka-->
 
 </details>
